@@ -1,6 +1,6 @@
 <h1 align="center">Hi 👋, I'm Dhruv Pahwa</h1>
 
-<h3 align="center">Product Manager from India</h3>
+<h3 align="center">Product Manager, Analyst & Data Scientist from India</h3>
 
 <img align="right" alt="Coding" width="400" src="https://media1.tenor.com/m/GfSX-u7VGM4AAAAC/coding.gif">
 
