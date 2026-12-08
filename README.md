@@ -8,7 +8,7 @@
   <img src="https://komarev.com/ghpvc/?username=dhruv-pahwa&label=Profile%20views&color=0e75b6&style=flat" alt="dhruv-pahwa" />
 </p>
 
-* 🔭 I’m currently working at **Ambak**
+* 🔭 I’m currently working at **idk**
 * 🌱 I’m currently learning **ML, DL, NLP, Gen AI, Agentic AI, Product Management**
 * 👯 I’m looking to collaborate on **Machine Learning**
 * 👨‍💻 All of my projects are available at **[GitHub](https://github.com/Dhruv-Pahwa)**
